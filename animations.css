@@ -1,0 +1,1 @@
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes heroZoom{from{transform:scale(1.04)}to{transform:scale(1)}}@keyframes spin{to{transform:rotate(360deg)}}
